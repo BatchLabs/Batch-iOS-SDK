@@ -17,7 +17,7 @@ The Batch iOS SDK requires Xcode 27.2 and iOS 15.0 or higher.
 You may also find this guide useful to review after integration to make sure you're ready to go live: [How can I test the integration on iOS?](https://help.batch.com/en/articles/2669866-how-can-i-test-the-integration-on-ios)
 
 # Releases
-We support Cocoapods, Carthage and SPM. You can also [integrate the Batch iOS SDK manually](https://doc.batch.com/ios/advanced/general#manual-framework-integration). 
+We support SPM and Carthage. CocoaPods trunk is read-only: 3.5.0 is the last version published there, use SPM instead.
  
 # Building
 

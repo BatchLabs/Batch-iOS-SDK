@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Batch",
-            url: "https://download.batch.com/sdk/ios/spm/BatchSDK-ios_spm-xcframework-3.5.0.zip",
-            checksum: "c2a04c678dfa8284a04d406213266f8bab0b01d45a455f707fe29f7ca922c6ef"
+            url: "https://download.batch.com/sdk/ios/spm/BatchSDK-ios_spm-xcframework-3.5.1.zip",
+            checksum: "80f38362a50781a30585c5f0b5f65c3aa29efcf898c55be72193b3f3fe9622d2"
         )
     ]
 )

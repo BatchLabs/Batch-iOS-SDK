@@ -11,6 +11,6 @@
  Comments should not use the // form, as the plist preprocessor will include them
  */
 
-#define BASDKVersion 3.5.0
-#define BAAPILevel 350
+#define BASDKVersion 3.5.1
+#define BAAPILevel 351
 #define BAMessagingAPILevel 35
